@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { ArrowUpRight } from '@lucide/svelte';
 	import { _ } from 'svelte-i18n';
+	import { base } from '$app/paths';
 </script>
 
 <footer
@@ -10,7 +11,7 @@
 	<div class="mb-auto flex w-2/3 flex-col md:w-1/6">
 		<h2 class="vision text-xl font-bold md:text-lg">{$_('application')}</h2>
 		<nav class="mt-0.5 flex flex-col space-y-1 text-sm md:mt-2">
-			<a href="/download" class="footer-button"
+			<a href="{base}/download" class="footer-button"
 				>{$_('installSavy')} <ArrowUpRight class="size-3" /></a
 			>
 			<a
