@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { _ } from 'svelte-i18n';
+	import { base } from '$app/paths';
 	import { onMount } from 'svelte';
 	import Button from '$lib/components/Button.svelte';
 	import Mockups from './../../assets/mockups.png';
@@ -30,13 +31,13 @@
 				<div class="flex w-full justify-between space-x-4">
 					<Button
 						label={$_('installSavy')}
-						href={'/download'}
+						href={`${base}/download`}
 						className="h-10 w-full"
 						openInNewTab={false}
 					/>
 					<Button
 						label={$_('discoverSavy')}
-						href={'/#solution'}
+						href={`${base}/#solution`}
 						className="h-10 w-full"
 						colorClass="outlined-button-color"
 						openInNewTab={false}
